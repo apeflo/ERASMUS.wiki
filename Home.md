@@ -23,3 +23,12 @@ Tareas propuestas para próxima reunión:
 * El profesor enviará documentos y configuración previsible del menú. 
 
 
+Reunión del día 20/10/2016
+* Tareas propuestas. 
+
+* Investigar cómo desde Wordpress puedo conectar a una aplicación externa. 
+* Investigar si la plantilla Ample admite noticias por columnas . 
+* Ver si el menú se puede mover a la izquierda. 
+* Incorporar desde el portal un acceso a la aplicación externa. 
+* Pensar en el diseño de la base de datos (erasmus). 
+* Publicar noticia http://moodle.iesgrancapitan.org/course/view.php?id=87
