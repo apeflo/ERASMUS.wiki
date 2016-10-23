@@ -27,6 +27,13 @@ Reunión del día 20/10/2016
 * Tareas propuestas. 
 
 * Investigar cómo desde Wordpress puedo conectar a una aplicación externa. 
+La idea es la siguente : 
+El proyecto constará de dos partes bien diferenciadas: 
+  1) Una funcionará como un gestor de contenidos. Podemos usar un CMS libre. En esta parte se publicarán noticias y documentos de interés. Visión: Pública. 
+  2) Otra parte funcionará sólo para usuarios registrados. A través de esta parte, los estudiantes registrarán sus solicitudes  para participar en el procedimiento erasmus, y más procesos. 
+   Esta parte es objeto de investigación, a ver si hay algún software que se pueda usar, o se realizará en PHP. 
+3) Ambas partes deben estar relacionadas, en el sentido de que desde la parte 1 se pueda llamar a la 2. 
+
 * Investigar si la plantilla Ample admite noticias por columnas . 
 * Ver si el menú se puede mover a la izquierda. 
 * Incorporar desde el portal un acceso a la aplicación externa. 
