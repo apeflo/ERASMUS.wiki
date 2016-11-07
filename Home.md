@@ -39,3 +39,16 @@ El proyecto constará de dos partes bien diferenciadas:
 * Incorporar desde el portal un acceso a la aplicación externa. 
 * Pensar en el diseño de la base de datos (erasmus). 
 * Publicar noticia http://moodle.iesgrancapitan.org/course/view.php?id=87
+
+Reunión del día 27/10/2016. 
+* Se ha diseñado la base de datos. 
+* Se ha diseñado un formulario para la entrada de datos, a algunas de las tablas. El formulario tiene la finalidad de recoger los datos de los alumnos solicitantes de las becas Erasmus. Se ha diseñado en función de un modelo de solicitud, ya propuesto por SEPIE. 
+Este formulario es de acceso pública, desde el portal. 
+
+Reunión del día 3/10/2016. 
+* Se pide desarrollar una parte de Administración. De acceso restringido. 
+* Esta parte, requerirá la programación de varios módulos. En función del tiempo, de que se disponga, se irán desarrollando. 
+* En principio  se pide desarrollar un módulo para baremar las solicitudes recibidas. Los baremos ya están fijados. 
+
+
+Se ha incorporado un link para rellenar el formulario de solicitud de beca. 
